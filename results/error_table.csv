@@ -1,0 +1,4 @@
+method,wall_time_s,n_steps,n_events,max_abs_H_on_sliding
+наивный,35.574826,236458,0,1.098080e+00
+регуляризация,1.076640,6001,0,1.098132e+00
+PK event-driven,0.950621,12010,14,0.000000e+00
